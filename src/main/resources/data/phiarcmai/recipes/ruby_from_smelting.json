@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "phiarcmai:ruby_ore"
+  },
+  "result": "phiarcmai:ruby",
+  "experience": 1.0,
+  "cookingtime": 200
+}

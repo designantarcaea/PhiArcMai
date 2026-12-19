@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "phiarcmai:block/bounce_pad"
+    },
+    "powered=true": {
+      "model": "phiarcmai:block/bounce_pad_powered"
+    }
+  }
+}

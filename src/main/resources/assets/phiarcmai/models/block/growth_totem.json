@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "phiarcmai:block/growth_totem_top",
+    "side": "phiarcmai:block/growth_totem_side"
+  }
+}

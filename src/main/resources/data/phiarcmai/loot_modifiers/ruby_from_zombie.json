@@ -1,0 +1,19 @@
+{
+  "type": "phiarcmai:add_item",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:entities/zombie"
+    },
+    {
+      "condition": "minecraft:killed_by_player"
+    },
+    {
+      "condition": "minecraft:random_chance_with_looting",
+      "chance": 0.05,
+      "looting_multiplier": 0.02
+    }
+  ],
+  "item": "phiarcmai:ruby",
+  "count": 1
+}

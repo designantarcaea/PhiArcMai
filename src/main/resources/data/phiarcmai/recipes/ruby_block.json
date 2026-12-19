@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "phiarcmai:ruby"
+    }
+  },
+  "result": {
+    "item": "phiarcmai:ruby_block"
+  }
+}

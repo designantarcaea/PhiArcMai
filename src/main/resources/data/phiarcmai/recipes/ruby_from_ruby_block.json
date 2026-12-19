@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "phiarcmai:ruby_block"
+    }
+  ],
+  "result": {
+    "item": "phiarcmai:ruby",
+    "count": 9
+  }
+}
