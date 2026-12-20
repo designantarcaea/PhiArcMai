@@ -37,5 +37,16 @@
   "message.phiarcmai.dash.need_boots": "Wear Ruby Boots to dash",
   "message.phiarcmai.dash.too_hungry": "Too hungry to dash",
   "commands.phiarcmai.heal.success": "Healed %s player(s)",
-  "commands.phiarcmai.magnet.success": "Gave Magnetism to %s player(s) for %s seconds"
+  "commands.phiarcmai.magnet.success": "Gave Magnetism to %s player(s) for %s seconds",
+  "item.phiarcmai.recall_shard": "Recall Shard",
+  "item.phiarcmai.recall_shard.tooltip.blank": "Right-click: remember this spot",
+  "item.phiarcmai.recall_shard.tooltip.place": "Remembers: %s (%s, %s, %s)",
+  "item.phiarcmai.recall_shard.tooltip.use": "Hold right-click: crush it and go back",
+  "item.phiarcmai.recall_shard.tooltip.rebind": "Sneak + right-click: remember this spot instead",
+  "message.phiarcmai.recall_shard.remembered": "The shard remembers this place",
+  "message.phiarcmai.recall_shard.blocked": "Something is blocking the remembered place",
+  "message.phiarcmai.recall_shard.lost": "That world can't be reached anymore",
+  "phiarcmai.dimension.minecraft.overworld": "Overworld",
+  "phiarcmai.dimension.minecraft.the_nether": "The Nether",
+  "phiarcmai.dimension.minecraft.the_end": "The End"
 }

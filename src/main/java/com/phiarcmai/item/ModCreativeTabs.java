@@ -31,6 +31,8 @@ public final class ModCreativeTabs
                     .icon(() -> new ItemStack(ModItems.RUBY.get()))
                     .withTabsBefore(CreativeModeTabs.SPAWN_EGGS) // place it after the vanilla tabs
                     .displayItems((parameters, output) -> {
+                        // Shard world
+                        output.accept(ModItems.RECALL_SHARD.get());
                         // Materials and blocks
                         output.accept(ModItems.RUBY.get());
                         output.accept(ModBlocks.RUBY_BLOCK.get());

@@ -101,6 +101,7 @@ public class PhiArcMai
             event.accept(ModItems.RUBY_AXE);
             event.accept(ModItems.RUBY_HOE);
             event.accept(ModItems.RUBY_WAND);
+            event.accept(ModItems.RECALL_SHARD);
         }
         else if (tab == CreativeModeTabs.COMBAT)
         {

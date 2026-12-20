@@ -50,6 +50,12 @@ public final class ModItems
                     .effect(() -> new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 600, 0), 1.0F) // 30 s of Resistance
                     .build())));
 
+    // ---- Shard world ----
+
+    // Remembers a place, then teleports you back there when crushed. Used up on use.
+    public static final RegistryObject<Item> RECALL_SHARD = ITEMS.register("recall_shard",
+            () -> new RecallShardItem(new Item.Properties().stacksTo(16).rarity(Rarity.UNCOMMON)));
+
     // ---- Tools: the numbers are extra attack damage and attack speed on top of the tier ----
 
     public static final RegistryObject<Item> RUBY_SWORD = ITEMS.register("ruby_sword",

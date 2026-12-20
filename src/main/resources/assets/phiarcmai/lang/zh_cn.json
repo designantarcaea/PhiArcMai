@@ -37,5 +37,16 @@
   "message.phiarcmai.dash.need_boots": "穿上红宝石靴子才能冲刺",
   "message.phiarcmai.dash.too_hungry": "太饿了，无法冲刺",
   "commands.phiarcmai.heal.success": "已治疗 %s 名玩家",
-  "commands.phiarcmai.magnet.success": "已给予 %s 名玩家 %s 秒的磁力效果"
+  "commands.phiarcmai.magnet.success": "已给予 %s 名玩家 %s 秒的磁力效果",
+  "item.phiarcmai.recall_shard": "回忆碎片",
+  "item.phiarcmai.recall_shard.tooltip.blank": "右键：记下现在的位置",
+  "item.phiarcmai.recall_shard.tooltip.place": "记住的位置：%s（%s, %s, %s）",
+  "item.phiarcmai.recall_shard.tooltip.use": "按住右键：捏碎它，回到那里",
+  "item.phiarcmai.recall_shard.tooltip.rebind": "潜行 + 右键：改为记下现在的位置",
+  "message.phiarcmai.recall_shard.remembered": "碎片记住了这里",
+  "message.phiarcmai.recall_shard.blocked": "记住的地方被堵住了",
+  "message.phiarcmai.recall_shard.lost": "那个世界已经回不去了",
+  "phiarcmai.dimension.minecraft.overworld": "主世界",
+  "phiarcmai.dimension.minecraft.the_nether": "下界",
+  "phiarcmai.dimension.minecraft.the_end": "末地"
 }

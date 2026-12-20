@@ -37,5 +37,16 @@
   "message.phiarcmai.dash.need_boots": "穿上紅寶石靴子才能衝刺",
   "message.phiarcmai.dash.too_hungry": "太餓了，無法衝刺",
   "commands.phiarcmai.heal.success": "已治療 %s 名玩家",
-  "commands.phiarcmai.magnet.success": "已給予 %s 名玩家 %s 秒的磁力效果"
+  "commands.phiarcmai.magnet.success": "已給予 %s 名玩家 %s 秒的磁力效果",
+  "item.phiarcmai.recall_shard": "回憶碎片",
+  "item.phiarcmai.recall_shard.tooltip.blank": "右鍵：記下現在的位置",
+  "item.phiarcmai.recall_shard.tooltip.place": "記住的位置：%s（%s, %s, %s）",
+  "item.phiarcmai.recall_shard.tooltip.use": "按住右鍵：捏碎它，回到那裡",
+  "item.phiarcmai.recall_shard.tooltip.rebind": "潛行 + 右鍵：改為記下現在的位置",
+  "message.phiarcmai.recall_shard.remembered": "碎片記住了這裡",
+  "message.phiarcmai.recall_shard.blocked": "記住的地方被堵住了",
+  "message.phiarcmai.recall_shard.lost": "那個世界已經回不去了",
+  "phiarcmai.dimension.minecraft.overworld": "主世界",
+  "phiarcmai.dimension.minecraft.the_nether": "地獄",
+  "phiarcmai.dimension.minecraft.the_end": "終界"
 }
