@@ -3,6 +3,13 @@
   "values": [
     "phiarcmai:ruby_block",
     "phiarcmai:ruby_ore",
-    "phiarcmai:bounce_pad"
+    "phiarcmai:bounce_pad",
+    "phiarcmai:phantom_diamond_ore",
+    "phiarcmai:decoy_mine",
+    "phiarcmai:love_furnace",
+    "phiarcmai:stair_crystal",
+    "phiarcmai:stair_crystal_stairs",
+    "phiarcmai:launch_ring",
+    "phiarcmai:washing_machine"
   ]
 }

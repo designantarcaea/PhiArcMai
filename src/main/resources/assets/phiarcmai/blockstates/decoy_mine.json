@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "phiarcmai:block/decoy_mine"
+    },
+    "stage=1": {
+      "model": "phiarcmai:block/decoy_mine_armed"
+    },
+    "stage=2": {
+      "model": "phiarcmai:block/decoy_mine_armed"
+    },
+    "stage=3": {
+      "model": "phiarcmai:block/decoy_mine_armed"
+    }
+  }
+}

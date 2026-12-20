@@ -10,7 +10,9 @@ import com.phiarcmai.entity.ModEntities;
 import com.phiarcmai.item.ModCreativeTabs;
 import com.phiarcmai.item.ModItems;
 import com.phiarcmai.loot.ModLootModifiers;
+import com.phiarcmai.menu.ModMenus;
 import com.phiarcmai.network.ModNetwork;
+import com.phiarcmai.worldgen.ModFeatures;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -46,6 +48,8 @@ public class PhiArcMai
         ModEffects.register(modEventBus);
         ModPotions.register(modEventBus);
         ModLootModifiers.register(modEventBus);
+        ModMenus.register(modEventBus);
+        ModFeatures.register(modEventBus);
         ModCreativeTabs.register(modEventBus);
 
         modEventBus.addListener(this::commonSetup);
@@ -81,18 +85,27 @@ public class PhiArcMai
         else if (tab == CreativeModeTabs.BUILDING_BLOCKS)
         {
             event.accept(ModBlocks.RUBY_BLOCK);
+            event.accept(ModBlocks.SKY_RAIL_BLOCK);
+            event.accept(ModBlocks.STAIR_CRYSTAL);
+            event.accept(ModBlocks.STAIR_CRYSTAL_STAIRS);
         }
         else if (tab == CreativeModeTabs.NATURAL_BLOCKS)
         {
             event.accept(ModBlocks.RUBY_ORE);
+            event.accept(ModBlocks.PHANTOM_DIAMOND_ORE);
         }
         else if (tab == CreativeModeTabs.FUNCTIONAL_BLOCKS)
         {
             event.accept(ModBlocks.GROWTH_TOTEM);
+            event.accept(ModBlocks.LOVE_FURNACE);
+            event.accept(ModBlocks.WASHING_MACHINE);
+            event.accept(ModBlocks.LAUNCH_RING);
         }
         else if (tab == CreativeModeTabs.REDSTONE_BLOCKS)
         {
             event.accept(ModBlocks.BOUNCE_PAD);
+            event.accept(ModBlocks.TOUCH_GLASS);
+            event.accept(ModBlocks.DECOY_MINE);
         }
         else if (tab == CreativeModeTabs.TOOLS_AND_UTILITIES)
         {
@@ -102,6 +115,8 @@ public class PhiArcMai
             event.accept(ModItems.RUBY_HOE);
             event.accept(ModItems.RUBY_WAND);
             event.accept(ModItems.RECALL_SHARD);
+            event.accept(ModItems.WHITE_GLOVE);
+            event.accept(ModItems.DUALITY_CORE);
         }
         else if (tab == CreativeModeTabs.COMBAT)
         {
@@ -111,10 +126,15 @@ public class PhiArcMai
             event.accept(ModItems.RUBY_LEGGINGS);
             event.accept(ModItems.RUBY_BOOTS);
             event.accept(ModItems.BLAST_RUBY);
+            event.accept(ModItems.TEMPO_PRISM);
+            event.accept(ModItems.RESONANCE_HAMMER);
+            event.accept(ModItems.AZURE_BLADE);
+            event.accept(ModItems.CRIMSON_BLADE);
         }
         else if (tab == CreativeModeTabs.FOOD_AND_DRINKS)
         {
             event.accept(ModItems.RUBY_APPLE);
+            event.accept(ModItems.STAMINA_BENTO);
         }
     }
 }

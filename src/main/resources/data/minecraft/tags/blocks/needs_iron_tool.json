@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "phiarcmai:ruby_block",
-    "phiarcmai:ruby_ore"
+    "phiarcmai:ruby_ore",
+    "phiarcmai:phantom_diamond_ore"
   ]
 }

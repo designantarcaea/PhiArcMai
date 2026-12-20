@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "C  ",
+    "CC ",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "item": "phiarcmai:stair_crystal"
+    }
+  },
+  "result": {
+    "item": "phiarcmai:stair_crystal_stairs",
+    "count": 4
+  }
+}

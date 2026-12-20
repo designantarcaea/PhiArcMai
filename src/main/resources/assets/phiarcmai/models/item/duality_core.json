@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "phiarcmai:item/duality_core"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "phiarcmai:dark": 1
+      },
+      "model": "phiarcmai:item/duality_core_dark"
+    }
+  ]
+}

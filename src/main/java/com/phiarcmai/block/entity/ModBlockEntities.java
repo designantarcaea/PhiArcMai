@@ -22,6 +22,16 @@ public final class ModBlockEntities
             BLOCK_ENTITIES.register("growth_totem",
                     () -> BlockEntityType.Builder.of(GrowthTotemBlockEntity::new, ModBlocks.GROWTH_TOTEM.get()).build(null));
 
+    @SuppressWarnings("DataFlowIssue")
+    public static final RegistryObject<BlockEntityType<LoveFurnaceBlockEntity>> LOVE_FURNACE =
+            BLOCK_ENTITIES.register("love_furnace",
+                    () -> BlockEntityType.Builder.of(LoveFurnaceBlockEntity::new, ModBlocks.LOVE_FURNACE.get()).build(null));
+
+    @SuppressWarnings("DataFlowIssue")
+    public static final RegistryObject<BlockEntityType<WashingMachineBlockEntity>> WASHING_MACHINE =
+            BLOCK_ENTITIES.register("washing_machine",
+                    () -> BlockEntityType.Builder.of(WashingMachineBlockEntity::new, ModBlocks.WASHING_MACHINE.get()).build(null));
+
     private ModBlockEntities()
     {
     }

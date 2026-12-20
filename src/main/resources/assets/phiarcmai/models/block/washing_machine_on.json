@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "phiarcmai:block/washing_machine_front_on",
+    "side": "phiarcmai:block/washing_machine_side",
+    "top": "phiarcmai:block/washing_machine_top"
+  }
+}

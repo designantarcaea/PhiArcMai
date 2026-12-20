@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "phiarcmai:block/touch_glass"
+    },
+    "powered=true": {
+      "model": "phiarcmai:block/touch_glass_on"
+    }
+  }
+}

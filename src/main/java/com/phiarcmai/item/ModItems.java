@@ -12,6 +12,7 @@ import net.minecraft.world.item.PickaxeItem;
 import net.minecraft.world.item.Rarity;
 import net.minecraft.world.item.ShovelItem;
 import net.minecraft.world.item.SwordItem;
+import net.minecraft.world.item.Tiers;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -55,6 +56,33 @@ public final class ModItems
     // Remembers a place, then teleports you back there when crushed. Used up on use.
     public static final RegistryObject<Item> RECALL_SHARD = ITEMS.register("recall_shard",
             () -> new RecallShardItem(new Item.Properties().stacksTo(16).rarity(Rarity.UNCOMMON)));
+
+    // Bats projectiles back; washed clean in the Washing Machine. Durability limits the stack to 1.
+    public static final RegistryObject<Item> WHITE_GLOVE = ITEMS.register("white_glove",
+            () -> new WhiteGloveItem(new Item.Properties().durability(128)));
+
+    // Switches between a safe mode and a risky, rewarding mode.
+    public static final RegistryObject<Item> DUALITY_CORE = ITEMS.register("duality_core",
+            () -> new DualityCoreItem(new Item.Properties().stacksTo(1).rarity(Rarity.RARE)));
+
+    // Thrown; opens a field that slows things down, then flings them.
+    public static final RegistryObject<Item> TEMPO_PRISM = ITEMS.register("tempo_prism",
+            () -> new TempoPrismItem(new Item.Properties().stacksTo(16)));
+
+    // A slow, heavy weapon with a timing bonus. The numbers: +6 damage and -3.2 speed on top of iron.
+    public static final RegistryObject<Item> RESONANCE_HAMMER = ITEMS.register("resonance_hammer",
+            () -> new ResonanceHammerItem(Tiers.IRON, 6, -3.2F, new Item.Properties().rarity(Rarity.UNCOMMON)));
+
+    // Two quick blades meant to be held together, one per hand.
+    public static final RegistryObject<Item> AZURE_BLADE = ITEMS.register("azure_blade",
+            () -> new CrossBladeItem(Tiers.IRON, 1, -1.8F, false, new Item.Properties()));
+    public static final RegistryObject<Item> CRIMSON_BLADE = ITEMS.register("crimson_blade",
+            () -> new CrossBladeItem(Tiers.IRON, 1, -1.8F, true, new Item.Properties()));
+
+    // A hearty meal. Fed to a Stamina Gate, it opens every gate nearby for a minute.
+    public static final RegistryObject<Item> STAMINA_BENTO = ITEMS.register("stamina_bento",
+            () -> new TooltipItem(new Item.Properties().food(new FoodProperties.Builder()
+                    .nutrition(8).saturationMod(0.8F).build())));
 
     // ---- Tools: the numbers are extra attack damage and attack speed on top of the tier ----
 

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "phiarcmai:block/love_furnace_front",
+    "side": "phiarcmai:block/love_furnace_side",
+    "top": "phiarcmai:block/love_furnace_top"
+  }
+}

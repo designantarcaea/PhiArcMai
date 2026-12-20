@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "phiarcmai:block/stamina_gate_open"
+  },
+  "render_type": "minecraft:translucent"
+}

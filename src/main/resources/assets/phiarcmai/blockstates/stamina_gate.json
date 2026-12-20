@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "phiarcmai:block/stamina_gate"
+    },
+    "open=true": {
+      "model": "phiarcmai:block/stamina_gate_open"
+    }
+  }
+}

@@ -23,6 +23,13 @@ public final class ModEntities
                     .updateInterval(10)        // ticks between position updates sent to clients
                     .build("blast_ruby"));
 
+    public static final RegistryObject<EntityType<TempoPrismEntity>> TEMPO_PRISM = ENTITY_TYPES.register("tempo_prism",
+            () -> EntityType.Builder.<TempoPrismEntity>of(TempoPrismEntity::new, MobCategory.MISC)
+                    .sized(0.25F, 0.25F)
+                    .clientTrackingRange(4)
+                    .updateInterval(10)
+                    .build("tempo_prism"));
+
     private ModEntities()
     {
     }

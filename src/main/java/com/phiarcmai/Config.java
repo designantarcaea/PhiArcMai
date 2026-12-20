@@ -34,6 +34,14 @@ public final class Config
             .comment("How far the Growth Totem reaches sideways, in blocks")
             .defineInRange("growthTotemRadius", 4, 1, 16);
 
+    public static final ForgeConfigSpec.DoubleValue DECOY_MINE_REAL_CHANCE = BUILDER
+            .comment("Chance (0 to 1) that a Decoy Mine is a real bomb instead of confetti")
+            .defineInRange("decoyMineRealChance", 0.1, 0.0, 1.0);
+
+    public static final ForgeConfigSpec.BooleanValue DECOY_MINE_BREAKS_BLOCKS = BUILDER
+            .comment("Whether a real Decoy Mine explosion breaks blocks (it always hurts entities)")
+            .define("decoyMineBreaksBlocks", false);
+
     static final ForgeConfigSpec SPEC = BUILDER.build();
 
     private Config()

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "phiarcmai:block/stair_crystal",
+    "top": "phiarcmai:block/stair_crystal",
+    "side": "phiarcmai:block/stair_crystal"
+  }
+}

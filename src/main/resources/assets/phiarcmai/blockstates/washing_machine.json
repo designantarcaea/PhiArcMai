@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,washing=false": {
+      "model": "phiarcmai:block/washing_machine"
+    },
+    "facing=north,washing=true": {
+      "model": "phiarcmai:block/washing_machine_on"
+    },
+    "facing=east,washing=false": {
+      "model": "phiarcmai:block/washing_machine",
+      "y": 90
+    },
+    "facing=east,washing=true": {
+      "model": "phiarcmai:block/washing_machine_on",
+      "y": 90
+    },
+    "facing=south,washing=false": {
+      "model": "phiarcmai:block/washing_machine",
+      "y": 180
+    },
+    "facing=south,washing=true": {
+      "model": "phiarcmai:block/washing_machine_on",
+      "y": 180
+    },
+    "facing=west,washing=false": {
+      "model": "phiarcmai:block/washing_machine",
+      "y": 270
+    },
+    "facing=west,washing=true": {
+      "model": "phiarcmai:block/washing_machine_on",
+      "y": 270
+    }
+  }
+}

@@ -31,8 +31,26 @@ public final class ModCreativeTabs
                     .icon(() -> new ItemStack(ModItems.RUBY.get()))
                     .withTabsBefore(CreativeModeTabs.SPAWN_EGGS) // place it after the vanilla tabs
                     .displayItems((parameters, output) -> {
-                        // Shard world
+                        // Shard world: items
                         output.accept(ModItems.RECALL_SHARD.get());
+                        output.accept(ModItems.WHITE_GLOVE.get());
+                        output.accept(ModItems.DUALITY_CORE.get());
+                        output.accept(ModItems.TEMPO_PRISM.get());
+                        output.accept(ModItems.RESONANCE_HAMMER.get());
+                        output.accept(ModItems.AZURE_BLADE.get());
+                        output.accept(ModItems.CRIMSON_BLADE.get());
+                        output.accept(ModItems.STAMINA_BENTO.get());
+                        // Shard world: blocks
+                        output.accept(ModBlocks.LAUNCH_RING.get());
+                        output.accept(ModBlocks.WASHING_MACHINE.get());
+                        output.accept(ModBlocks.LOVE_FURNACE.get());
+                        output.accept(ModBlocks.SKY_RAIL_BLOCK.get());
+                        output.accept(ModBlocks.TOUCH_GLASS.get());
+                        output.accept(ModBlocks.DECOY_MINE.get());
+                        output.accept(ModBlocks.PHANTOM_DIAMOND_ORE.get());
+                        output.accept(ModBlocks.STAIR_CRYSTAL.get());
+                        output.accept(ModBlocks.STAIR_CRYSTAL_STAIRS.get());
+                        output.accept(ModBlocks.STAMINA_GATE.get());
                         // Materials and blocks
                         output.accept(ModItems.RUBY.get());
                         output.accept(ModBlocks.RUBY_BLOCK.get());
